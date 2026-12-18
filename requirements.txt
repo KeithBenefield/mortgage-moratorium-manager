@@ -1,0 +1,9 @@
+# Runtime packages imported by main.py (versions from the project's .venv, Python 3.13.1)
+pandas==2.3.1
+openpyxl==3.1.5  # used by pandas to read and write .xlsx files
+matplotlib==3.10.3  # also draws the PDF report
+seaborn==0.13.2
+tkcalendar==1.6.1
+
+# Optional, only to build the Windows exe
+# pyinstaller==6.14.2

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# PyInstaller / Inno Setup build output
+build/
+dist/
+Installer/
+*.exe
+
+# Files the app writes at runtime
+mortgage_report.pdf
+mortgage_report.pdf.tmp
+mortgage_data.xlsx
+backups/
+balance_plot.png
+owner_name.txt
+loan_terms.json
+mortgages/
+
+# Spreadsheets and Excel lock files (loan data stays private)
+*.xlsx
+~$*
+
+# Test leftovers
+test_plot.png
